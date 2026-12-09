@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2ValidPartey</title>
+<meta name="description" content="2ValidPartey is a streetwear movement for people who choose authenticity, confidence and self-belief. Stay valid. Stay different.">
+<meta name="theme-color" content="#0A0A0A">
+<meta property="og:title" content="2ValidPartey">
+<meta property="og:description" content="Streetwear for people who choose authenticity, confidence and self-belief. Stay valid. Stay different.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&family=Mr+Dafoe&display=swap">
+<style>
+body{margin:0;background:#0A0A0A}
+html{scroll-behavior:smooth}
+img{display:block}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid #C6FF3D;outline-offset:3px}
+.bar{position:fixed;top:env(safe-area-inset-top,0px);left:0;width:100%;height:3px;background:var(--acc);transform:scaleX(0);transform-origin:0 50%;z-index:50;pointer-events:none}
+.ln{display:block;overflow:hidden}
+.li{display:block;animation:up 1s cubic-bezier(.2,.8,.2,1) both}
+.ln:nth-child(2) .li{animation-delay:.15s}
+@keyframes up{from{transform:translateY(110%)}to{transform:none}}
+.flick{animation:flick 4s infinite 3s}
+@keyframes flick{0%,92%,100%{opacity:1}94%{opacity:.4}96%{opacity:1}98%{opacity:.5}}
+.fade{animation:fi .9s .7s cubic-bezier(.2,.8,.2,1) both}
+.fade2{animation-delay:.9s}
+.fade3{animation-delay:1.1s}
+@keyframes fi{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.hero-img{animation:reveal 1.2s cubic-bezier(.2,.8,.2,1) both,float 6s ease-in-out 1.2s infinite}
+@keyframes reveal{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0)}}
+@keyframes float{50%{transform:translateY(-14px)}}
+.tagp{animation:ring 2s infinite}
+@keyframes ring{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--acc) 60%,transparent)}100%{box-shadow:0 0 0 14px color-mix(in srgb,var(--acc) 0%,transparent)}}
+.track{display:inline-block;animation:mq 28s linear infinite}
+.track:hover{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+.btn{position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s,background .3s,color .3s}
+.btn::before{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:rgba(255,255,255,.4);transform:skewX(-25deg);transition:left .6s}
+.btn:hover::before{left:130%}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 30px color-mix(in srgb,var(--acc) 30%,transparent)}
+.pbtn:hover{background:var(--acc)!important;color:#0A0A0A!important;border-color:var(--acc)!important}
+.nv{position:relative}
+.nv::after{content:"";position:absolute;left:0;bottom:6px;height:2px;width:0;background:var(--acc);transition:width .3s}
+.nv:hover::after{width:100%}
+.card{transition:transform .3s,border-color .3s,box-shadow .3s}
+.card:hover{transform:translateY(-6px);border-color:var(--acc)!important;box-shadow:0 20px 40px color-mix(in srgb,var(--acc) 10%,transparent)}
+.pc{transition:transform .3s}
+.pc:hover{transform:translateY(-8px)}
+.pz>img{transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.pc:hover .pz>img{transform:scale(1.08)}
+.lk{overflow:hidden}
+.lk img{transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.lk:hover img{transform:scale(1.05)}
+.wob{display:inline-block;animation:wob 3s ease-in-out infinite}
+.wob2{animation-delay:.4s}
+.wob3{animation-delay:.8s}
+@keyframes wob{50%{transform:skewX(-8deg) translateX(10px)}}
+@keyframes bumpA{50%{transform:scale(1.25) rotate(-4deg)}}
+@keyframes bumpB{50%{transform:scale(1.25) rotate(-4deg)}}
+@supports (animation-timeline:view()){
+.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% entry 35%}
+@keyframes rv{from{opacity:0;translate:0 50px}to{opacity:1;translate:0 0}}
+.bar{animation:grow linear both;animation-timeline:scroll(root)}
+@keyframes grow{to{transform:scaleX(1)}}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.bar{top:0}
+</style>
+</head>
+<body>
+
+
+<div style="--acc: #C6FF3D; width: 100%; background: #0A0A0A; color: #F5F5F5; font-family: 'Inter', system-ui, sans-serif; font-size: 16px; line-height: 1.6">
+<div class="bar"></div>
+
+<!-- NAV -->
+<header style="background: #0A0A0A; border-bottom: 1px solid #222222">
+<div style="max-width: 1240px; margin: 0 auto; padding: 16px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px">
+<a href="#top" style="text-decoration: none; font-family: 'Anton', 'Arial Narrow', sans-serif; font-size: 26px; letter-spacing: 1px; text-transform: uppercase; color: #F5F5F5">2valid<span style="color: #C6FF3D">partey</span></a>
+<nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 28px; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 500">
+<a class="nv" href="#about" style="text-decoration: none; color: #F5F5F5; padding: 10px 0">Movement</a>
+<a class="nv" href="#shop" style="text-decoration: none; color: #F5F5F5; padding: 10px 0">Shop</a>
+<a class="nv" href="#look" style="text-decoration: none; color: #F5F5F5; padding: 10px 0">Lookbook</a>
+<a id="bagLabel" href="#order" style="text-decoration: none; background: #C6FF3D; color: #0A0A0A; padding: 10px 20px; border-radius: 30px; font-weight: 600; letter-spacing: 0.08em; ">Bag (0)</a>
+</nav>
+</div>
+</header>
+
+<!-- HERO -->
+<section id="top" style="background: radial-gradient(circle at 80% 30%, #1D2A05 0, #0A0A0A 55%)">
+<div style="max-width: 1240px; margin: 0 auto; padding: 64px 24px 80px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 26px">
+<p class="fade" style="margin: 0; font-size: 13px; letter-spacing: 0.28em; text-transform: uppercase; color: #C6FF3D; font-weight: 500">Streetwear collection · Drop 01</p>
+<h1 style="margin: 0; font-family: 'Anton', 'Arial Narrow', sans-serif; font-weight: 400; text-transform: uppercase; font-size: clamp(60px, 10vw, 136px); line-height: 0.95; letter-spacing: 1px"><span class="ln"><span class="li">Stay <span class="flick" style="color: #C6FF3D">valid.</span></span></span><span class="ln"><span class="li">Stay different.</span></span></h1>
+<p class="fade fade2" style="margin: 0; max-width: 500px; font-size: 18px; color: #A8A8AE">2validpartey is a movement for people who choose authenticity, confidence, and self-belief. Premium streetwear built for your journey.</p>
+<div class="fade fade3" style="display: flex; flex-wrap: wrap; gap: 14px">
+<a class="btn" href="#shop" style="text-decoration: none; background: #C6FF3D; color: #0A0A0A; padding: 16px 34px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; font-size: 13px">Shop the drop</a>
+<a class="btn" href="#about" style="text-decoration: none; border: 1px solid #F5F5F5; color: #F5F5F5; padding: 15px 33px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; font-size: 13px">Our story</a>
+</div>
+</div>
+<div class="hero-img" style="flex: 1 1 360px; min-width: 0; max-width: 520px; margin: 0 auto; position: relative">
+<img src="images/p-2vp.jpg" alt="Wearer smiling in a white 2VP tee outside" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; border-radius: 6px">
+<div class="tagp" style="position: absolute; left: 18px; bottom: 22px; background: #C6FF3D; color: #0A0A0A; padding: 8px 18px; font-family: 'Mr Dafoe', cursive; font-size: 32px; line-height: 1.1">Stay Valid</div>
+</div>
+</div>
+</section>
+
+<!-- STRIP -->
+<section style="background: #C6FF3D; color: #0A0A0A; overflow: hidden">
+<div class="track" style="white-space: nowrap; padding: 14px 0; font-family: 'Anton', 'Arial Narrow', sans-serif; font-size: 24px; letter-spacing: 3px; text-transform: uppercase"><span style="padding-right: 24px">Stay valid • Stay different • 2validpartey • Authentic • Confident • Real • Stay valid • Stay different • 2validpartey • Authentic • Confident • Real • Stay valid • Stay different • 2validpartey • Authentic • Confident • Real •</span><span style="padding-right: 24px">Stay valid • Stay different • 2validpartey • Authentic • Confident • Real • Stay valid • Stay different • 2validpartey • Authentic • Confident • Real • Stay valid • Stay different • 2validpartey • Authentic • Confident • Real •</span></div>
+</section>
+
+<!-- MOVEMENT -->
+<section id="about" style="background: #0A0A0A">
+<div style="max-width: 1240px; margin: 0 auto; padding: 100px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: flex-start">
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; color: #C6FF3D">The movement</p>
+<h2 style="margin: 0; font-family: 'Anton', 'Arial Narrow', sans-serif; font-weight: 400; text-transform: uppercase; font-size: clamp(40px, 6vw, 72px); line-height: 1; letter-spacing: 1px">More than a brand</h2>
+<blockquote style="margin: 0; padding-left: 24px; border-left: 3px solid #C6FF3D; font-size: 24px; line-height: 1.45; font-weight: 400; color: #F5F5F5">2validpartey is a movement for people who choose authenticity, confidence, and self-belief. It represents the journey to becoming valid in your purpose, style, and mindset.</blockquote>
+</div>
+<p style="flex: 1 1 360px; min-width: 0; margin: 0; padding-top: 44px; font-size: 18px; color: #A8A8AE; max-width: 520px">Every piece we make is a reminder: you don't need permission to be yourself. From the streets of Harare to wherever you're headed, we dress the ones who walk their own path, together.</p>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div class="rv card" style="flex: 1 1 300px; min-width: 0; background: #141414; border: 1px solid #222222; padding: 36px 32px 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 14px">
+<div style="font-family: 'Anton', 'Arial Narrow', sans-serif; font-size: 72px; line-height: 1; color: #C6FF3D">2</div>
+<p style="margin: 0; font-size: 18px; color: #D4D4D8">A journey from where you are to where you want to be.</p>
+</div>
+<div class="rv card" style="flex: 1 1 300px; min-width: 0; background: #141414; border: 1px solid #222222; padding: 36px 32px 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 14px">
+<div style="font-family: 'Anton', 'Arial Narrow', sans-serif; font-size: 72px; line-height: 1; color: #C6FF3D; text-transform: uppercase">Valid</div>
+<p style="margin: 0; font-size: 18px; color: #D4D4D8">Being authentic, real, respected, and confident in who you are.</p>
+</div>
+<div class="rv card" style="flex: 1 1 300px; min-width: 0; background: #141414; border: 1px solid #222222; padding: 36px 32px 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 14px">
+<div style="font-family: 'Anton', 'Arial Narrow', sans-serif; font-size: 72px; line-height: 1; color: #C6FF3D; text-transform: uppercase">Partey</div>
+<p style="margin: 0; font-size: 18px; color: #D4D4D8">A movement, community, lifestyle, and positive energy, rather than just a party.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- SHOP -->
+<section id="shop" style="background: #111111">
+<div style="max-width: 1240px; margin: 0 auto; padding: 100px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 64px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 40px">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; color: #C6FF3D">Drop 01</p>
+<h2 style="margin: 0; font-family: 'Anton', 'Arial Narrow', sans-serif; font-weight: 400; text-transform: uppercase; font-size: clamp(44px, 7vw, 88px); line-height: 1; letter-spacing: 1px">The collection</h2>
+</div>
+<p style="flex: 1 1 320px; min-width: 0; max-width: 420px; margin: 0; color: #A8A8AE; font-size: 17px">Front print on the chest, signature print on the back. The small inset on each piece shows the back. Add pieces to your bag, then send us your list.</p>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 28px">
+<h3 style="margin: 0; padding-bottom: 14px; border-bottom: 1px solid #222222; font-size: 13px; letter-spacing: 0.24em; text-transform: uppercase; font-weight: 600; color: #A8A8AE">Tees</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 40px 28px">
+<article class="pc rv" style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 16px; background: #141414">
+<div class="pz" style="position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: #E4E4E1">
+<img src="images/tee-front.jpg" alt="White tee with 2ValidPartey wordmark, front" style="width: 100%; height: 100%; object-fit: cover">
+<div style="position: absolute; right: 12px; bottom: 12px; width: 32%; aspect-ratio: 4 / 3; border: 2px solid #0A0A0A; overflow: hidden; background: #E4E4E1">
+<img src="images/tee-back.jpg" alt="White tee with Stay Valid script, back" style="width: 100%; height: 100%; object-fit: cover">
+<span style="position: absolute; left: 0; top: 0; background: #0A0A0A; color: #F5F5F5; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; padding: 3px 7px; font-weight: 600">Back</span>
+</div>
+</div>
+<div style="padding: 0 20px 24px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 16px">
+<h4 style="margin: 0; font-family: 'Anton', 'Arial Narrow', sans-serif; font-weight: 400; text-transform: uppercase; font-size: 28px; line-height: 1.1; letter-spacing: 1px">Valid Logo Tee</h4>
+<p style="margin: 0; font-weight: 600; font-size: 20px; color: #C6FF3D">$10</p>
+</div>
+<p style="margin: 0; color: #A8A8AE; font-size: 15px">White, black print. Wordmark front, Stay Valid script back.</p>
+<button class="btn pbtn add" type="button" data-name="Valid Logo Tee" data-price="10" style="width: 100%; padding: 14px; background: transparent; border: 1px solid #444444; color: #F5F5F5; font-family: 'Inter', system-ui, sans-serif; font-weight: 600; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; cursor: pointer">Add to bag</button>
+</div>
+</article>
+<article class="pc rv" style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 16px; background: #141414">
+<div class="pz" style="position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: #3A3A3D">
+<img src="images/drip-front.jpg" alt="White tee with dripping 2VP mark, front" style="width: 100%; height: 100%; object-fit: cover">
+<div style="position: absolute; right: 12px; bottom: 12px; width: 32%; aspect-ratio: 4 / 3; border: 2px solid #0A0A0A; overflow: hidden; background: #3A3A3D">
+<img src="images/drip-back.jpg" alt="White tee with large dripping V, back" style="width: 100%; height: 100%; object-fit: cover">
+<span style="position: absolute; left: 0; top: 0; background: #0A0A0A; color: #F5F5F5; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; padding: 3px 7px; font-weight: 600">Back</span>
+</div>
+</div>
+<div style="padding: 0 20px 24px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 16px">
+<h4 style="margin: 0; font-family: 'Anton', 'Arial Narrow', sans-serif; font-weight: 400; text-transform: uppercase; font-size: 28px; line-height: 1.1; letter-spacing: 1px">2VP Drip Tee</h4>
+<p style="margin: 0; font-weight: 600; font-size: 20px; color: #C6FF3D">$10</p>
+</div>
+<p style="margin: 0; color: #A8A8AE; font-size: 15px">White, black print. 2VP mark front, towering dripping V back.</p>
+<button class="btn pbtn add" type="button" data-name="2VP Drip Tee" data-price="10" style="width: 100%; padding: 14px; background: transparent; border: 1px solid #444444; color: #F5F5F5; font-family: 'Inter', system-ui, sans-serif; font-weight: 600; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; cursor: pointer">Add to bag</button>
+</div>
+</article>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 28px">
+<h3 style="margin: 0; padding-bottom: 14px; border-bottom: 1px solid #222222; font-size: 13px; letter-spacing: 0.24em; text-transform: uppercase; font-weight: 600; color: #A8A8AE">Hoodies</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 40px 28px">
+<article class="pc rv" style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 16px; background: #141414">
+<div class="pz" style="position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: #D9D9D6">
+<img src="images/hood-white-front.jpg" alt="White hoodie with black 2ValidPartey print, front" style="width: 100%; height: 100%; object-fit: cover">
+<div style="position: absolute; right: 12px; bottom: 12px; width: 32%; aspect-ratio: 4 / 3; border: 2px solid #0A0A0A; overflow: hidden; background: #D9D9D6">
+<img src="images/hood-white-back.jpg" alt="White hoodie with black Stay Valid print, back" style="width: 100%; height: 100%; object-fit: cover">
+<span style="position: absolute; left: 0; top: 0; background: #0A0A0A; color: #F5F5F5; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; padding: 3px 7px; font-weight: 600">Back</span>
+</div>
+</div>
+<div style="padding: 0 20px 24px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 16px">
+<h4 style="margin: 0; font-family: 'Anton', 'Arial Narrow', sans-serif; font-weight: 400; text-transform: uppercase; font-size: 26px; line-height: 1.1; letter-spacing: 1px">Valid Hoodie</h4>
+<p style="margin: 0; font-weight: 600; font-size: 20px; color: #C6FF3D">$15</p>
+</div>
+<p style="margin: 0; color: #A8A8AE; font-size: 15px">White, black print.</p>
+<button class="btn pbtn add" type="button" data-name="Valid Hoodie" data-price="15" style="width: 100%; padding: 14px; background: transparent; border: 1px solid #444444; color: #F5F5F5; font-family: 'Inter', system-ui, sans-serif; font-weight: 600; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; cursor: pointer">Add to bag</button>
+</div>
+</article>
+<article class="pc rv" style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 16px; background: #141414">
+<div class="pz" style="position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: #D9D9D6">
+<img src="images/hood-pink-front.jpg" alt="White hoodie with hot pink 2ValidPartey print, front" style="width: 100%; height: 100%; object-fit: cover">
+<div style="position: absolute; right: 12px; bottom: 12px; width: 32%; aspect-ratio: 4 / 3; border: 2px solid #0A0A0A; overflow: hidden; background: #D9D9D6">
+<img src="images/hood-pink-back.jpg" alt="White hoodie with hot pink Stay Valid print, back" style="width: 100%; height: 100%; object-fit: cover">
+<span style="position: absolute; left: 0; top: 0; background: #0A0A0A; color: #F5F5F5; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; padding: 3px 7px; font-weight: 600">Back</span>
+</div>
+</div>
+<div style="padding: 0 20px 24px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 16px">
+<h4 style="margin: 0; font-family: 'Anton', 'Arial Narrow', sans-serif; font-weight: 400; text-transform: uppercase; font-size: 26px; line-height: 1.1; letter-spacing: 1px">Valid Hoodie Pink</h4>
+<p style="margin: 0; font-weight: 600; font-size: 20px; color: #C6FF3D">$15</p>
+</div>
+<p style="margin: 0; color: #A8A8AE; font-size: 15px">White, hot pink print.</p>
+<button class="btn pbtn add" type="button" data-name="Valid Hoodie Pink" data-price="15" style="width: 100%; padding: 14px; background: transparent; border: 1px solid #444444; color: #F5F5F5; font-family: 'Inter', system-ui, sans-serif; font-weight: 600; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; cursor: pointer">Add to bag</button>
+</div>
+</article>
+<article class="pc rv" style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 16px; background: #141414">
+<div class="pz" style="position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: #D9D9D6">
+<img src="images/hood-black-front.jpg" alt="Black hoodie with white 2ValidPartey print, front" style="width: 100%; height: 100%; object-fit: cover">
+<div style="position: absolute; right: 12px; bottom: 12px; width: 32%; aspect-ratio: 4 / 3; border: 2px solid #0A0A0A; overflow: hidden; background: #D9D9D6">
+<img src="images/hood-black-back.jpg" alt="Black hoodie with white Stay Valid print, back" style="width: 100%; height: 100%; object-fit: cover">
+<span style="position: absolute; left: 0; top: 0; background: #0A0A0A; color: #F5F5F5; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; padding: 3px 7px; font-weight: 600">Back</span>
+</div>
+</div>
+<div style="padding: 0 20px 24px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 16px">
+<h4 style="margin: 0; font-family: 'Anton', 'Arial Narrow', sans-serif; font-weight: 400; text-transform: uppercase; font-size: 26px; line-height: 1.1; letter-spacing: 1px">Valid Hoodie Black</h4>
+<p style="margin: 0; font-weight: 600; font-size: 20px; color: #C6FF3D">$15</p>
+</div>
+<p style="margin: 0; color: #A8A8AE; font-size: 15px">Black, white print.</p>
+<button class="btn pbtn add" type="button" data-name="Valid Hoodie Black" data-price="15" style="width: 100%; padding: 14px; background: transparent; border: 1px solid #444444; color: #F5F5F5; font-family: 'Inter', system-ui, sans-serif; font-weight: 600; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; cursor: pointer">Add to bag</button>
+</div>
+</article>
+</div>
+</div>
+</div>
+</section>
+
+<!-- MANIFESTO -->
+<section style="background: #0A0A0A; text-align: center">
+<div style="max-width: 1240px; margin: 0 auto; padding: 110px 24px; box-sizing: border-box">
+<h2 style="margin: 0; font-family: 'Anton', 'Arial Narrow', sans-serif; font-weight: 400; text-transform: uppercase; font-size: clamp(56px, 11vw, 150px); line-height: 1; letter-spacing: 1px">Be <span class="wob" style="color: #C6FF3D">real.</span><br>Be <span class="wob wob2" style="color: #C6FF3D">respected.</span><br>Be <span class="wob wob3" style="color: #C6FF3D">valid.</span></h2>
+</div>
+</section>
+
+<!-- LOOKBOOK -->
+<section id="look" style="background: #111111">
+<div style="max-width: 1240px; margin: 0 auto; padding: 100px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 40px">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; color: #C6FF3D">Lookbook</p>
+<h2 style="margin: 0; font-family: 'Anton', 'Arial Narrow', sans-serif; font-weight: 400; text-transform: uppercase; font-size: clamp(44px, 7vw, 88px); line-height: 1; letter-spacing: 1px">Seen on the valid</h2>
+</div>
+<p style="flex: 1 1 320px; min-width: 0; max-width: 420px; margin: 0; color: #A8A8AE; font-size: 17px">The prints on real people, in real light, on real streets.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 14px">
+<figure class="rv lk" style="flex: 1 1 240px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 10px">
+<img src="images/p-front.jpg" alt="Front of the white wordmark tee worn outdoors" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover">
+<figcaption style="font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 600; color: #A8A8AE">Valid Logo Tee, front</figcaption>
+</figure>
+<figure class="rv lk" style="flex: 1 1 240px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 10px">
+<img src="images/p-sv.jpg" alt="Back of the white tee with Stay Valid script print" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover">
+<figcaption style="font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 600; color: #A8A8AE">Valid Logo Tee, back</figcaption>
+</figure>
+<figure class="rv lk" style="flex: 1 1 240px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 10px">
+<img src="images/p-vback.jpg" alt="Back of the white drip tee with large black V" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover">
+<figcaption style="font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 600; color: #A8A8AE">2VP Drip Tee, back</figcaption>
+</figure>
+<figure class="rv lk" style="flex: 1 1 240px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 10px">
+<img src="images/p-vfence.jpg" alt="Wearer facing a wooden fence in a white tee with the V print on the back" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover">
+<figcaption style="font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 600; color: #A8A8AE">2VP Drip Tee, in the garden</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<!-- ORDER -->
+<section id="order" style="background: #0A0A0A">
+<div style="max-width: 1240px; margin: 0 auto; padding: 100px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px 72px">
+<div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; color: #C6FF3D">Your bag</p>
+<h2 style="margin: 0; font-family: 'Anton', 'Arial Narrow', sans-serif; font-weight: 400; text-transform: uppercase; font-size: clamp(44px, 7vw, 88px); line-height: 1; letter-spacing: 1px">Get your <span style="color: #C6FF3D">piece.</span></h2>
+<div style="background: #141414; border: 1px solid #222222; padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 600; color: #A8A8AE">In your bag</p>
+<p id="bagText" style="margin: 0; font-size: 18px; color: #F5F5F5; white-space: pre-line">Nothing yet. Add pieces from the collection.</p>
+<p id="bagTotal" style="margin: 0; font-size: 20px; font-weight: 600; color: #C6FF3D"></p>
+<button id="clearBag" type="button" style="align-self: flex-start; padding: 10px 18px; background: transparent; border: 1px solid #444444; color: #F5F5F5; font-family: 'Inter', system-ui, sans-serif; font-weight: 600; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; cursor: pointer">Clear bag</button>
+</div>
+<p style="margin: 0; font-size: 17px; color: #A8A8AE; max-width: 480px">The bag is a list, not a payment. Send it to us on WhatsApp with your size and we will confirm your order.</p>
+<a id="waLink" class="btn" href="https://wa.me/263778538679?text=Hi%202validpartey%2C%20I%20want%20to%20order.%20" target="_blank" rel="noopener" style="align-self: flex-start; text-decoration: none; background: #C6FF3D; color: #0A0A0A; padding: 16px 34px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; font-size: 13px">Order on WhatsApp</a>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-wrap: wrap; gap: 20px; align-content: flex-start">
+<div style="flex: 1 1 190px; min-width: 0; border: 1px solid #222222; padding: 24px; box-sizing: border-box">
+<h3 style="margin: 0 0 8px; font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 600; color: #A8A8AE">WhatsApp</h3>
+<a href="https://wa.me/263778538679" style="margin: 0; font-size: 18px; font-weight: 500; color: #F5F5F5; text-decoration: none">077 853 8679</a>
+</div>
+<div style="flex: 1 1 190px; min-width: 0; border: 1px solid #222222; padding: 24px; box-sizing: border-box">
+<h3 style="margin: 0 0 8px; font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 600; color: #A8A8AE">Instagram</h3>
+<p style="margin: 0; font-size: 18px; font-weight: 500">@2validpartey</p>
+</div>
+<div style="flex: 1 1 190px; min-width: 0; border: 1px solid #222222; padding: 24px; box-sizing: border-box">
+<h3 style="margin: 0 0 8px; font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 600; color: #A8A8AE">Sizes</h3>
+<p style="margin: 0; font-size: 18px; font-weight: 500">All sizes available</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background: #0A0A0A; border-top: 1px solid #222222">
+<div style="max-width: 1240px; margin: 0 auto; padding: 40px 24px 56px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; color: #A8A8AE; font-size: 14px">
+<a href="#top" style="text-decoration: none; font-family: 'Anton', 'Arial Narrow', sans-serif; font-size: 24px; letter-spacing: 1px; text-transform: uppercase; color: #F5F5F5">2valid<span style="color: #C6FF3D">partey</span></a>
+<span>Harare, Zimbabwe · @2validpartey</span>
+<span>© 2026 2validpartey. Stay valid. Stay different.</span>
+</div>
+<div style="padding: 0 24px 36px; text-align: center; font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; color: #8A8A92">Made by Mazvoss</div>
+</footer>
+
+</div>
+
+<script>
+(function(){
+var bag=[];
+var label=document.getElementById('bagLabel'),text=document.getElementById('bagText'),total=document.getElementById('bagTotal'),wa=document.getElementById('waLink');
+var NUM='263778538679';
+function render(){
+  var sum=bag.reduce(function(s,i){return s+i.price},0);
+  label.textContent='Bag ('+bag.length+')';
+  text.textContent=bag.length?bag.map(function(i){return i.name+' \u00b7 $'+i.price}).join('\n'):'Nothing yet. Add pieces from the collection.';
+  total.textContent=bag.length?'Total $'+sum:'';
+  var msg=bag.length?'Hi 2validpartey, I want to order:\n'+bag.map(function(i){return i.name+' ($'+i.price+')'}).join('\n')+'\nTotal: $'+sum+'\nSize: ':'Hi 2validpartey, I want to order. ';
+  wa.href='https://wa.me/'+NUM+'?text='+encodeURIComponent(msg);
+}
+function bump(){
+  label.style.animation='none';void label.offsetWidth;
+  label.style.animation=(bag.length%2?'bumpA':'bumpB')+' 0.45s ease';
+}
+document.querySelectorAll('.add').forEach(function(b){
+  b.addEventListener('click',function(){
+    bag.push({name:b.getAttribute('data-name'),price:Number(b.getAttribute('data-price'))});
+    render();bump();
+  });
+});
+document.getElementById('clearBag').addEventListener('click',function(){bag=[];render();});
+render();
+})();
+</script>
+</body>
+</html>
